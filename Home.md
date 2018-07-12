@@ -1,6 +1,6 @@
 ### Welcome to the Quantum library
-[1 Introduction](https://bbgithub.dev.bloomberg.com/adamian/quantum-public/wiki/1.-Introduction)
+[1 Introduction](https://github.com/bloomberg/quantum/wiki/1.-Introduction)
 
-[2 Architecture](https://bbgithub.dev.bloomberg.com/adamian/quantum-public/wiki/2.-Architecture)
+[2 Architecture](https://github.com/bloomberg/quantum/wiki/2.-Architecture)
 
-[3 API documentation](https://bbgithub.dev.bloomberg.com/adamian/quantum-public/wiki/3.-API-documentation)
+[3 API documentation](https://github.com/bloomberg/quantum/wiki/3.-API-documentation)
